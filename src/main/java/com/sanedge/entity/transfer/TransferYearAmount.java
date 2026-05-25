@@ -1,0 +1,13 @@
+package com.sanedge.entity.transfer;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class TransferYearAmount {
+    private String year;
+    private Long totalAmount;
+}

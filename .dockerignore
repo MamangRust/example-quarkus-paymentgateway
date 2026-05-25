@@ -1,0 +1,7 @@
+*
+!pom.xml
+!src/**
+!.mvn/**
+!mvnw
+!docker-entrypoint.sh
+!docker-entrypoint-native.sh
